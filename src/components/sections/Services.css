@@ -1,0 +1,77 @@
+.services-grid {
+  margin-top: clamp(2rem, 5vh, 4rem);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+.services-list {
+  border-top: 1px solid var(--line);
+}
+
+/* скульптура "прилипає" і обертається, поки список гортається повз */
+.services-visual {
+  position: sticky;
+  top: 12vh;
+  height: 76vh;
+}
+
+.service-row {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  grid-template-areas:
+    'index title'
+    'index desc';
+  align-items: baseline;
+  column-gap: clamp(1rem, 2vw, 2rem);
+  padding: clamp(1.75rem, 4vh, 3rem) 0;
+  border-bottom: 1px solid var(--line);
+  transition: padding-left 0.4s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.service-row:hover {
+  padding-left: 1rem;
+}
+
+.service-index {
+  grid-area: index;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  letter-spacing: 0.18em;
+  color: var(--accent);
+}
+
+.service-title {
+  grid-area: title;
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+.service-desc {
+  grid-area: desc;
+  margin-top: 0.9rem;
+  color: var(--muted);
+  font-size: var(--fs-body);
+  max-width: 46ch;
+}
+
+@media (max-width: 1023px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .service-row {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'index'
+      'title'
+      'desc';
+    gap: 0.5rem;
+  }
+}

@@ -1,0 +1,31 @@
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  pointer-events: none;
+  /* без mix-blend-mode: blend поверх канваса змушує композитор
+     перемальовувати весь стек — на слабких GPU це дорого */
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* рухаємо патерн, а не шар — компонується без гігантської текстури */
+  animation: grain-shift 0.9s steps(6) infinite;
+}
+
+@keyframes grain-shift {
+  0% { background-position: 0 0; }
+  20% { background-position: -9px 12px; }
+  40% { background-position: 12px -9px; }
+  60% { background-position: -12px -6px; }
+  80% { background-position: 9px 9px; }
+  100% { background-position: 0 0; }
+}
+
+.grain--static {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain {
+    animation: none;
+  }
+}

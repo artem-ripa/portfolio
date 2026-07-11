@@ -1,0 +1,72 @@
+.stack {
+  padding: 0; /* marquee на всю ширину */
+}
+
+.stack .tag {
+  margin-left: var(--pad-x);
+}
+
+.stack-marquees {
+  margin-top: clamp(2rem, 5vh, 4rem);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 3vh, 2rem);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: clamp(1.5rem, 4vh, 3rem) 0;
+  overflow: hidden;
+}
+
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee-track {
+  display: inline-flex;
+  align-items: center;
+  animation: marquee-scroll 36s linear infinite;
+  will-change: transform;
+}
+
+.marquee--reverse .marquee-track {
+  animation-direction: reverse;
+}
+
+.marquee:hover .marquee-track,
+.stack--paused .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.marquee--reverse .marquee-item {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--muted);
+}
+
+.marquee-dot {
+  font-size: 0.5em;
+  color: var(--accent);
+  margin: 0 clamp(1.25rem, 3vw, 2.5rem);
+  -webkit-text-stroke: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}

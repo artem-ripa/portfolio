@@ -1,0 +1,13 @@
+/* спільний канвас лежить поверх фону, але під контентом (z-index: 2 у секцій) */
+.scene-canvas {
+  position: fixed !important;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* плейсхолдер, який відстежує кожна вʼюшка */
+.scene-view {
+  position: absolute;
+  inset: 0;
+}

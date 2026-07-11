@@ -1,0 +1,29 @@
+/* ── Design tokens — natural / editorial palette ───────────── */
+:root {
+  /* palette: warm paper, ink, terracotta — nothing "AI neon" */
+  --bg: #f3efe7;
+  --bg-2: #eae4d8;
+  --bg-3: #e0d8c8;
+  --ink: #1c1914;
+  --muted: #8d8577;
+  --accent: #b4552d;
+  --accent-soft: rgba(180, 85, 45, 0.12);
+  --line: rgba(28, 25, 20, 0.14);
+
+  /* type */
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Space Grotesk', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* scale — clamp() keeps typography fluid between breakpoints */
+  --fs-hero: clamp(3.6rem, 12.5vw, 12rem);
+  --fs-h2: clamp(2.2rem, 6.5vw, 6rem);
+  --fs-h3: clamp(1.6rem, 4vw, 3.4rem);
+  --fs-body: clamp(1rem, 1.4vw, 1.25rem);
+  --fs-mono: clamp(0.68rem, 0.9vw, 0.8rem);
+
+  /* rhythm */
+  --pad-x: clamp(1.25rem, 5vw, 5rem);
+  --section-gap: clamp(6rem, 14vh, 11rem);
+}
