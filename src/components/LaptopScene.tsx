@@ -9,8 +9,8 @@ import { isLowEnd } from '../three/quality'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const MODEL_URL = '/models/mac.glb'
-const DRACO_PATH = '/draco/'
+const MODEL_URL = `${import.meta.env.BASE_URL}models/mac.glb`
+const DRACO_PATH = `${import.meta.env.BASE_URL}draco/`
 
 function smoothstep(edge0: number, edge1: number, x: number): number {
   const t = Math.min(1, Math.max(0, (x - edge0) / (edge1 - edge0)))

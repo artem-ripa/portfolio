@@ -1,55 +1,33 @@
-# Артем Ріпа — Portfolio
+# Artem Ripa: portfolio
 
-Односторінковий преміум-сайт-портфоліо англійською. Природна редакційна
-естетика: теплий папір, чорнило, теракота — жодних "AI-неонових" кольорів.
-Три WebGL-сцени (дюни в hero, глиняна скульптура, що обертається скролом,
-камінці в Contact), scrub-анімації на кожен скрол, line-reveal типографіка,
-плавний скрол, кастомний курсор, кіно-зерно.
+Personal portfolio site with WebGL scenes and scroll-driven animation.
 
-## Стек
+**Live:** [artem-ripa.github.io/portfolio](https://artem-ripa.github.io/portfolio/)
 
-- **Vite + React + TypeScript**
-- **Three.js / React Three Fiber** — три сцени: дюни (шейдер), глиняний камінь
-  (scrub-обертання), камінці (дрейф + паралакс)
-- **GSAP + ScrollTrigger** — scrub-підсвітка маніфесту, count-up цифр,
-  hero-паралакс, reveal-анімації
-- **Lenis** — інерційний плавний скрол
-- Vanilla CSS з дизайн-токенами (`src/styles/tokens.css`)
+## Stack
 
-## Запуск
+- Vite, React, TypeScript
+- Three.js with React Three Fiber
+- GSAP ScrollTrigger and Lenis
+- Plain CSS with design tokens (`src/styles/tokens.css`)
+
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Сайт підніметься на `http://localhost:5199`.
+The site opens at <http://localhost:5199>. Use `npm run build` for a production build.
 
-Продакшн-збірка:
+## Performance and accessibility
 
-```bash
-npm run build
-npm run preview
-```
+- WebGL scenes load lazily and are turned off on mobile and with `prefers-reduced-motion`
+- Three.js geometry is disposed on unmount
+- Semantic HTML and visible focus states
 
-## Структура
+All site copy lives in `src/data/content.ts`. Pushes to `main` deploy to GitHub Pages.
 
-```
-src/
-  data/content.ts        — увесь контент (проєкти, сервіси, контакти)
-  hooks/                 — useLenis, useFadeUp, useIsMobile, useReducedMotion
-  components/
-    HeroScene.tsx        — R3F-сцена (граф вузлів)
-    Header, Cursor, Grain
-    ui/                  — RevealLines (line-by-line reveal), Magnetic
-    sections/            — Hero, Intro, Services, Work, Stack, Stats, Process, Contact, Footer
-  styles/                — tokens.css (дизайн-токени), global.css
-```
+## Author
 
-## Продуктивність і доступність
-
-- WebGL-сцена вантажиться ліниво і вимикається на мобільних та при
-  `prefers-reduced-motion` (замість неї — статичний градієнт).
-- Геометрії Three.js диспозяться при демонтажі.
-- Reveal-анімації відпрацьовують один раз (`once: true`) і не тримають слухачів.
-- Семантичний HTML, фокус-стани, достатній контраст тексту.
+Artem Ripa, [github.com/artem-ripa](https://github.com/artem-ripa)

@@ -20,7 +20,7 @@ export const projects: Array<{
     description:
       'A chatbot that answers from the client’s knowledge base (FAQ/PDF) through RAG and escalates hard questions to a human.',
     tags: ['n8n', 'OpenAI', 'RAG'],
-    link: 'https://github.com/artem14883/demo-1-support-bot-rag',
+    link: 'https://github.com/artem-ripa/demo-1-support-bot-rag',
     linkLabel: 'GitHub',
     variant: 'canyon',
     sky: '#f4e2c0',
@@ -32,43 +32,43 @@ export const projects: Array<{
     description:
       'An assistant for car dealerships: form intake → LLM scores and sorts the lead → Google Sheets + a Gmail draft reply. A manager that never sleeps.',
     tags: ['n8n', 'OpenAI', 'Structured Output'],
-    link: 'https://github.com/artem14883/demo-2-lead-qualification',
+    link: 'https://github.com/artem-ripa/demo-2-lead-qualification',
     linkLabel: 'GitHub',
     variant: 'dunes',
     sky: '#f7e6c4',
   },
   {
     index: '03',
-    title: 'Content Automation',
-    subtitle: 'Editorial pipeline',
+    title: 'Meeting to Tasks',
+    subtitle: 'Recordings into Notion tasks',
     description:
-      'A topic goes in → the LLM writes a structured first draft → pushed to Notion and logged in Google Sheets. Live presentation built with Three.js.',
-    tags: ['n8n', 'OpenAI', 'Notion API', 'Three.js'],
-    link: 'https://artem14883.github.io/demo-3-content-automation/',
-    linkLabel: 'Live',
+      'A meeting recording goes in → speech-to-text and an LLM extract tasks, owners and deadlines → a person confirms in Telegram → tasks appear in Notion.',
+    tags: ['TypeScript', 'n8n', 'Whisper', 'Notion API'],
+    link: 'https://github.com/artem-ripa/demo-4-meeting-to-tasks',
+    linkLabel: 'GitHub',
     variant: 'cairn',
     sky: '#f1e9d8',
   },
   {
     index: '04',
-    title: 'Realco',
-    subtitle: 'Real-estate landing',
+    title: 'Nice Gadgets',
+    subtitle: 'React web app',
     description:
-      'A responsive landing page hand-coded from a Figma design. Three breakpoints, clean semantics.',
-    tags: ['HTML', 'CSS', 'Figma'],
-    link: 'https://artem14883.github.io/Realco/',
+      'A phone and gadget catalog with search, sorting, favorites, a cart and a light/dark theme.',
+    tags: ['React', 'TypeScript', 'SCSS Modules'],
+    link: 'https://artem-ripa.github.io/nice-gadgets-store/',
     linkLabel: 'Live',
     variant: 'arch',
     sky: '#f2e0c0',
   },
   {
     index: '05',
-    title: 'Whirle',
-    subtitle: 'Interactive landing',
+    title: 'Sushi Shinobi',
+    subtitle: 'Restaurant website',
     description:
-      'A landing page with interactions and a hamburger menu, built without frameworks.',
-    tags: ['HTML', 'CSS', 'JS'],
-    link: 'https://artem14883.github.io/Whirle/',
+      'A website for a sushi cafe with Three.js scenes and an admin panel for editing the menu, built without frameworks.',
+    tags: ['HTML', 'CSS', 'JS', 'Three.js'],
+    link: 'https://artem-ripa.github.io/Whirle/',
     linkLabel: 'Live',
     variant: 'silk',
     sky: '#f6ead6',
@@ -118,7 +118,7 @@ export const stats = [
 ]
 
 export const manifesto =
-  'From banking sales to AI automation. I build systems that run without me — and fast, beautiful web products that sell.'
+  'From banking client service to AI automation. I build systems that run without me — and fast, beautiful web products that sell.'
 
 // words that get the accent color during the scroll highlight
 export const manifestoAccents = ['AI', 'automation.', 'without', 'me']
@@ -146,8 +146,8 @@ export const process = [
 
 export const contacts = {
   email: 'ripaartem25@gmail.com',
-  github: 'https://github.com/artem14883',
-  githubLabel: 'github.com/artem14883',
+  github: 'https://github.com/artem-ripa',
+  githubLabel: 'github.com/artem-ripa',
   status: 'Open to freelance projects',
   location: 'Kyiv, Ukraine',
   coords: '50.4501° N, 30.5234° E',
